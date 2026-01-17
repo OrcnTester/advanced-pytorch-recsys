@@ -1,5 +1,10 @@
 # Advanced PyTorch Techniques & Applications (Packt) — Recommender Systems Module
 
+### Latest Run (Baseline MF)
+- Precision@10: 0.0205
+- Recall@10: 0.2050
+- Eval protocol: 1 positive + 100 negatives / user
+
 Hands-on recommender systems mini-project in PyTorch.
 Goal: build a simple RecSys pipeline end-to-end (dataset → model → train → evaluate),
 then improve it by incorporating user/item information and evaluating with Precision@K / Recall@K.
