@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/processed/
+artifacts/checkpoints/
+artifacts/reports/
+.DS_Store

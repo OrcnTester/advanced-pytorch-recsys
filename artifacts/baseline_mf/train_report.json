@@ -1,0 +1,19 @@
+{
+  "data": "data/raw/interactions.csv",
+  "out": "artifacts\\baseline_mf",
+  "n_users": 200,
+  "n_items": 400,
+  "embed_dim": 64,
+  "epochs": 5,
+  "batch_size": 1024,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "num_neg": 10,
+  "rating_norm": "none",
+  "checkpoint": "artifacts\\baseline_mf\\model.pt",
+  "split": {
+    "train_interactions": 5916,
+    "test_interactions": 200
+  },
+  "device": "cpu"
+}
